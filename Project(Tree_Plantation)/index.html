@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green India | Save Trees, Save Future 🌱</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <i class="fas fa-seedling"></i> Green India
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="plantation.html">Add Plantation</a></li>
+            <li><a href="records.html">Records</a></li>
+            <li><a href="awareness.html">Awareness</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle">🌙</button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Save Trees, Save Future 🌱</h1>
+        <p>Join us in our mission to track and increase the forest cover of India. Every tree planted is a step towards a sustainable and greener future for our nation.</p>
+        <div style="display: flex; gap: 1rem;">
+            <a href="dashboard.html" class="btn btn-primary">View Dashboard</a>
+            <a href="plantation.html" class="btn" style="background: white; color: var(--primary-color);">Start Planting</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="section-title">
+            <h2>Why Forest Cover Matters?</h2>
+            <p>Forests are the lungs of our planet. In India, they support biodiversity, regulate climate, and provide livelihoods to millions.</p>
+        </section>
+
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-cloud-moon" style="font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                <h3>Climate Control</h3>
+                <p>Forests help in maintaining the Earth's temperature by absorbing CO2 and releasing oxygen.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-tint" style="font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                <h3>Water Cycle</h3>
+                <p>Trees play a crucial role in the water cycle by releasing water vapor into the atmosphere.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-paw" style="font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                <h3>Biodiversity</h3>
+                <p>India's forests are home to thousands of unique species of flora and fauna.</p>
+            </div>
+        </div>
+
+        <section style="margin-top: 5rem;">
+            <div class="card" style="text-align: center;">
+                <h3>Community Impact</h3>
+                <div class="progress-container">
+                    <div class="progress-bar"></div>
+                </div>
+                <p style="font-size: 1.2rem;">Total Trees Planted by our Community: <span id="total-trees-count" style="font-weight: 700; color: var(--primary-color);">0</span></p>
+                <p style="font-size: 0.9rem; color: #777; margin-top: 0.5rem;">Join the movement and help us reach 1,00,000 trees!</p>
+            </div>
+        </section>
+    </div>
+
+    <footer style="text-align: center; padding: 2rem; border-top: 1px solid var(--border-color); margin-top: 4rem;">
+        <p>&copy; 2026 Green India. Built for Environmental Awareness.</p>
+    </footer>
+
+    <script src="scripts/data.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

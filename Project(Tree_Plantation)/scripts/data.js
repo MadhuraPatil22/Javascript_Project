@@ -1,0 +1,42 @@
+// State-wise Forest Cover Dataset from ISFR (India State of Forest Report)
+const forestData = [
+  { "state": "Andhra Pradesh", "forestArea": 29137, "percentage": 17.88 },
+  { "state": "Arunachal Pradesh", "forestArea": 66688, "percentage": 79.63 },
+  { "state": "Assam", "forestArea": 28327, "percentage": 36.11 },
+  { "state": "Bihar", "forestArea": 7306, "percentage": 7.76 },
+  { "state": "Chhattisgarh", "forestArea": 55611, "percentage": 41.13 },
+  { "state": "Delhi", "forestArea": 195, "percentage": 13.18 },
+  { "state": "Goa", "forestArea": 2237, "percentage": 60.43 },
+  { "state": "Gujarat", "forestArea": 14857, "percentage": 7.57 },
+  { "state": "Haryana", "forestArea": 1602, "percentage": 3.62 },
+  { "state": "Himachal Pradesh", "forestArea": 15434, "percentage": 27.72 },
+  { "state": "Jammu & Kashmir", "forestArea": 23612, "percentage": 10.62 },
+  { "state": "Jharkhand", "forestArea": 23611, "percentage": 29.62 },
+  { "state": "Karnataka", "forestArea": 38575, "percentage": 20.11 },
+  { "state": "Kerala", "forestArea": 21144, "percentage": 54.42 },
+  { "state": "Madhya Pradesh", "forestArea": 77482, "percentage": 25.14 },
+  { "state": "Maharashtra", "forestArea": 50778, "percentage": 16.50 },
+  { "state": "Manipur", "forestArea": 16847, "percentage": 75.46 },
+  { "state": "Meghalaya", "forestArea": 17119, "percentage": 76.33 },
+  { "state": "Mizoram", "forestArea": 18006, "percentage": 85.41 },
+  { "state": "Nagaland", "forestArea": 12486, "percentage": 75.31 },
+  { "state": "Odisha", "forestArea": 51619, "percentage": 33.15 },
+  { "state": "Punjab", "forestArea": 1849, "percentage": 3.67 },
+  { "state": "Rajasthan", "forestArea": 16630, "percentage": 4.86 },
+  { "state": "Sikkim", "forestArea": 3342, "percentage": 47.10 },
+  { "state": "Tamil Nadu", "forestArea": 26364, "percentage": 20.27 },
+  { "state": "Telangana", "forestArea": 20582, "percentage": 18.36 },
+  { "state": "Tripura", "forestArea": 7726, "percentage": 73.68 },
+  { "state": "Uttar Pradesh", "forestArea": 14806, "percentage": 6.15 },
+  { "state": "Uttarakhand", "forestArea": 24303, "percentage": 45.44 },
+  { "state": "West Bengal", "forestArea": 16902, "percentage": 19.04 },
+  { "state": "A & N Islands", "forestArea": 6743, "percentage": 81.74 },
+  { "state": "Chandigarh", "forestArea": 22, "percentage": 19.32 },
+  { "state": "Dadra & Nagar Haveli", "forestArea": 207, "percentage": 42.16 },
+  { "state": "Daman & Diu", "forestArea": 20, "percentage": 18.46 },
+  { "state": "Lakshadweep", "forestArea": 27, "percentage": 90.33 },
+  { "state": "Puducherry", "forestArea": 52, "percentage": 10.70 }
+];
+
+// Setting to window for universal access
+window.forestData = forestData;

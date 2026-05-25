@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Environmental Awareness | Green India</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <i class="fas fa-seedling"></i> Green India
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="plantation.html">Add Plantation</a></li>
+            <li><a href="records.html">Records</a></li>
+            <li><a href="awareness.html" class="active">Awareness</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle">🌙</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="section-title">
+            <h2>Environmental Awareness</h2>
+            <p>Knowledge is the first step towards conservation. Learn about the importance of trees and how to protect them.</p>
+        </section>
+
+        <div class="grid">
+            <div class="card awareness-card">
+                <i class="fas fa-biohazard"></i>
+                <h3>Deforestation Facts</h3>
+                <p>India remains one of the top countries with significant forest loss due to urbanisation and industrial needs. Between 2015 and 2020, the world lost 10 million hectares of forest per year.</p>
+            </div>
+            <div class="card awareness-card">
+                <i class="fas fa-leaf"></i>
+                <h3>Benefits of Trees</h3>
+                <ol style="margin-left: 1.2rem; padding-top: 0.5rem;">
+                    <li>Produce Oxygen</li>
+                    <li>Reduce Soil Erosion</li>
+                    <li>Combat Global Warming</li>
+                    <li>Provide Shade and Cooling</li>
+                </ol>
+            </div>
+            <div class="card awareness-card">
+                <i class="fas fa-hands-helping"></i>
+                <h3>What You Can Do</h3>
+                <ul style="margin-left: 1.2rem; padding-top: 0.5rem;">
+                    <li>Reduce paper consumption</li>
+                    <li>Plant at least one tree every year</li>
+                    <li>Support local conservation groups</li>
+                    <li>Educate children about nature</li>
+                </ul>
+            </div>
+        </div>
+
+        <section style="margin-top: 4rem;">
+            <div class="card" style="background: var(--primary-color); color: white; border: none;">
+                <div style="display: flex; align-items: center; gap: 2rem; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 300px;">
+                        <h2>Every Action Counts</h2>
+                        <p style="margin-top: 1rem; font-size: 1.1rem; opacity: 0.9;">"The best time to plant a tree was 20 years ago. The second best time is now." - Chinese Proverb</p>
+                        <a href="plantation.html" class="btn" style="background: white; color: var(--primary-color); margin-top: 1.5rem; display: inline-block;">Join the Mission</a>
+                    </div>
+                    <div style="flex: 1; text-align: center;">
+                        <i class="fas fa-tree" style="font-size: 8rem; opacity: 0.2;"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer style="text-align: center; padding: 2rem; border-top: 1px solid var(--border-color); margin-top: 4rem;">
+        <p>&copy; 2026 Green India. Built for Environmental Awareness.</p>
+    </footer>
+
+    <script src="scripts/data.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

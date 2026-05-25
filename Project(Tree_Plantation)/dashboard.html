@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Green India</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <i class="fas fa-seedling"></i> Green India
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html" class="active">Dashboard</a></li>
+            <li><a href="plantation.html">Add Plantation</a></li>
+            <li><a href="records.html">Records</a></li>
+            <li><a href="awareness.html">Awareness</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle">🌙</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="section-title">
+            <h2>State-wise Forest Cover</h2>
+            <p>Explore the forest cover statistics across different Indian states.</p>
+        </section>
+
+        <div class="grid" style="grid-template-columns: 2fr 1fr;">
+            <div class="card">
+                <h3>Forest Cover Comparison</h3>
+                <div style="height: 400px; width: 100%;">
+                    <canvas id="forestChart"></canvas>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Top 5 States (% Cover)</h3>
+                <div id="top-states-list" style="margin-top: 1rem;">
+                    <!-- Top 5 states will be injected here -->
+                </div>
+                <hr style="margin: 1.5rem 0; border: 0.5px solid var(--border-color);">
+                <h3>Quick Stats</h3>
+                <div style="margin-top: 1rem;">
+                    <p>Total Forest Area: <b>7,13,789 sq km</b></p>
+                    <p>National Avg: <b>21.71%</b></p>
+                </div>
+            </div>
+        </div>
+
+        <section style="margin-top: 4rem;">
+            <div class="card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                    <h3>All States Data</h3>
+                    <div style="display: flex; gap: 1rem;">
+                        <input type="text" id="stateSearch" placeholder="Search state..." style="padding: 0.5rem; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color);">
+                    </div>
+                </div>
+                <div class="table-container">
+                    <table id="stateTable">
+                        <thead>
+                            <tr>
+                                <th>State Name</th>
+                                <th>Forest Area (sq km)</th>
+                                <th>% Cover</th>
+                                <th>Category</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                            <!-- Data injected by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer style="text-align: center; padding: 2rem; border-top: 1px solid var(--border-color); margin-top: 4rem;">
+        <p>&copy; 2026 Green India. Built for Environmental Awareness.</p>
+    </footer>
+
+    <script src="scripts/data.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/dashboard.js"></script>
+</body>
+</html>

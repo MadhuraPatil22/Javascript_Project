@@ -1,0 +1,372 @@
+[
+  {
+    "State/UTs": "Andhra Pradesh",
+    "Geographical area": "1,62,968",
+    "Very dense forest": "1,994",
+    "Mod. dense forest": "13,938",
+    "Open forest": "13,205",
+    "Total forest": "29,137",
+    "Percentage of geographical area": "17.88",
+    "Scrub": "8,255"
+  },
+  {
+    "State/UTs": "Arunachal Pradesh",
+    "Geographical area": "83,743",
+    "Very dense forest": "21,095",
+    "Mod. dense forest": "30,557",
+    "Open forest": "15,036",
+    "Total forest": "66,688",
+    "Percentage of geographical area": "79.63",
+    "Scrub": "229"
+  },
+  {
+    "State/UTs": "Assam",
+    "Geographical area": "78,438",
+    "Very dense forest": "2,795",
+    "Mod. dense forest": "10,279",
+    "Open forest": "15,253",
+    "Total forest": "28,327",
+    "Percentage of geographical area": "36.11",
+    "Scrub": "173"
+  },
+  {
+    "State/UTs": "Bihar",
+    "Geographical area": "94,163",
+    "Very dense forest": "333",
+    "Mod. dense forest": "3,280",
+    "Open forest": "3,693",
+    "Total forest": "7,306",
+    "Percentage of geographical area": "7.76",
+    "Scrub": "250"
+  },
+  {
+    "State/UTs": "Chhattisgarh",
+    "Geographical area": "1,35,192",
+    "Very dense forest": "7,068",
+    "Mod. dense forest": "32,198",
+    "Open forest": "16,345",
+    "Total forest": "55,611",
+    "Percentage of geographical area": "41.13",
+    "Scrub": "610"
+  },
+  {
+    "State/UTs": "Delhi",
+    "Geographical area": "1,483",
+    "Very dense forest": "6.72",
+    "Mod. dense forest": "56.42",
+    "Open forest": "132.30",
+    "Total forest": "195.44",
+    "Percentage of geographical area": "13.18",
+    "Scrub": "0.30"
+  },
+  {
+    "State/UTs": "Goa",
+    "Geographical area": "3,702",
+    "Very dense forest": "538",
+    "Mod. dense forest": "576",
+    "Open forest": "1,123",
+    "Total forest": "2,237",
+    "Percentage of geographical area": "60.43",
+    "Scrub": "0"
+  },
+  {
+    "State/UTs": "Gujarat",
+    "Geographical area": "1,96,244",
+    "Very dense forest": "378",
+    "Mod. dense forest": "5,092",
+    "Open forest": "9,387",
+    "Total forest": "14,857",
+    "Percentage of geographical area": "7.57",
+    "Scrub": "2,994"
+  },
+  {
+    "State/UTs": "Haryana",
+    "Geographical area": "44,212",
+    "Very dense forest": "28",
+    "Mod. dense forest": "451",
+    "Open forest": "1,123",
+    "Total forest": "1,602",
+    "Percentage of geographical area": "3.62",
+    "Scrub": "154"
+  },
+  {
+    "State/UTs": "Himachal Pradesh",
+    "Geographical area": "55,673",
+    "Very dense forest": "3,113",
+    "Mod. dense forest": "7,126",
+    "Open forest": "5,195",
+    "Total forest": "15,434",
+    "Percentage of geographical area": "27.72",
+    "Scrub": "315"
+  },
+  {
+    "State/UTs": "Jammu & Kashmir",
+    "Geographical area": "2,22,236",
+    "Very dense forest": "4,281",
+    "Mod. dense forest": "8,612",
+    "Open forest": "10,719",
+    "Total forest": "23,612",
+    "Percentage of geographical area": "10.62",
+    "Scrub": "548"
+  },
+  {
+    "State/UTs": "Jharkhand",
+    "Geographical area": "79,716",
+    "Very dense forest": "2,603",
+    "Mod. dense forest": "9,687",
+    "Open forest": "11,321",
+    "Total forest": "23,611",
+    "Percentage of geographical area": "29.62",
+    "Scrub": "688"
+  },
+  {
+    "State/UTs": "Karnataka",
+    "Geographical area": "1,91,791",
+    "Very dense forest": "4,501",
+    "Mod. dense forest": "21,048",
+    "Open forest": "13,026",
+    "Total forest": "38,575",
+    "Percentage of geographical area": "20.11",
+    "Scrub": "4,484"
+  },
+  {
+    "State/UTs": "Kerala",
+    "Geographical area": "38,852",
+    "Very dense forest": "1,935",
+    "Mod. dense forest": "9,508",
+    "Open forest": "9,701",
+    "Total forest": "21,144",
+    "Percentage of geographical area": "54.42",
+    "Scrub": "13"
+  },
+  {
+    "State/UTs": "Madhya Pradesh",
+    "Geographical area": "3,08,252",
+    "Very dense forest": "6,676",
+    "Mod. dense forest": "34,341",
+    "Open forest": "36,465",
+    "Total forest": "77,482",
+    "Percentage of geographical area": "25.14",
+    "Scrub": "6,002"
+  },
+  {
+    "State/UTs": "Maharashtra",
+    "Geographical area": "3,07,713",
+    "Very dense forest": "8,721",
+    "Mod. dense forest": "20,572",
+    "Open forest": "21,485",
+    "Total forest": "50,778",
+    "Percentage of geographical area": "16.50",
+    "Scrub": "4,256"
+  },
+  {
+    "State/UTs": "Manipur",
+    "Geographical area": "22,327",
+    "Very dense forest": "905",
+    "Mod. dense forest": "6,386",
+    "Open forest": "9,556",
+    "Total forest": "16,847",
+    "Percentage of geographical area": "75.46",
+    "Scrub": "1,181"
+  },
+  {
+    "State/UTs": "Meghalaya",
+    "Geographical area": "22,429",
+    "Very dense forest": "489",
+    "Mod. dense forest": "9,267",
+    "Open forest": "7,363",
+    "Total forest": "17,119",
+    "Percentage of geographical area": "76.33",
+    "Scrub": "600"
+  },
+  {
+    "State/UTs": "Mizoram",
+    "Geographical area": "21,081",
+    "Very dense forest": "157",
+    "Mod. dense forest": "5,801",
+    "Open forest": "12,048",
+    "Total forest": "18,006",
+    "Percentage of geographical area": "85.41",
+    "Scrub": "1"
+  },
+  {
+    "State/UTs": "Nagaland",
+    "Geographical area": "16,579",
+    "Very dense forest": "1,273",
+    "Mod. dense forest": "4,534",
+    "Open forest": "6,679",
+    "Total forest": "12,486",
+    "Percentage of geographical area": "75.31",
+    "Scrub": "635"
+  },
+  {
+    "State/UTs": "Odisha",
+    "Geographical area": "1,55,707",
+    "Very dense forest": "6,970",
+    "Mod. dense forest": "21,552",
+    "Open forest": "23,097",
+    "Total forest": "51,619",
+    "Percentage of geographical area": "33.15",
+    "Scrub": "4,327"
+  },
+  {
+    "State/UTs": "Punjab",
+    "Geographical area": "50,362",
+    "Very dense forest": "8",
+    "Mod. dense forest": "801",
+    "Open forest": "1,040",
+    "Total forest": "1,849",
+    "Percentage of geographical area": "3.67",
+    "Scrub": "33"
+  },
+  {
+    "State/UTs": "Rajasthan",
+    "Geographical area": "3,42,239",
+    "Very dense forest": "78",
+    "Mod. dense forest": "4,342",
+    "Open forest": "12,210",
+    "Total forest": "16,630",
+    "Percentage of geographical area": "4.86",
+    "Scrub": "4,760"
+  },
+  {
+    "State/UTs": "Sikkim",
+    "Geographical area": "7,096",
+    "Very dense forest": "1,102",
+    "Mod. dense forest": "1,552",
+    "Open forest": "688",
+    "Total forest": "3,342",
+    "Percentage of geographical area": "47.10",
+    "Scrub": "307"
+  },
+  {
+    "State/UTs": "Tamil Nadu",
+    "Geographical area": "1,30,060",
+    "Very dense forest": "3,605",
+    "Mod. dense forest": "11,030",
+    "Open forest": "11,729",
+    "Total forest": "26,364",
+    "Percentage of geographical area": "20.27",
+    "Scrub": "715"
+  },
+  {
+    "State/UTs": "Telangana",
+    "Geographical area": "1,12,077",
+    "Very dense forest": "1,608",
+    "Mod. dense forest": "8,787",
+    "Open forest": "10,187",
+    "Total forest": "20,582",
+    "Percentage of geographical area": "18.36",
+    "Scrub": "3,615"
+  },
+  {
+    "State/UTs": "Tripura",
+    "Geographical area": "10,486",
+    "Very dense forest": "654",
+    "Mod. dense forest": "5,236",
+    "Open forest": "1,836",
+    "Total forest": "7,726",
+    "Percentage of geographical area": "73.68",
+    "Scrub": "29"
+  },
+  {
+    "State/UTs": "Uttar Pradesh",
+    "Geographical area": "2,40,928",
+    "Very dense forest": "2,617",
+    "Mod. dense forest": "4,080",
+    "Open forest": "8,109",
+    "Total forest": "14,806",
+    "Percentage of geographical area": "6.15",
+    "Scrub": "587"
+  },
+  {
+    "State/UTs": "Uttarakhand",
+    "Geographical area": "53,483",
+    "Very dense forest": "5,047",
+    "Mod. dense forest": "12,805",
+    "Open forest": "6,451",
+    "Total forest": "24,303",
+    "Percentage of geographical area": "45.44",
+    "Scrub": "383"
+  },
+  {
+    "State/UTs": "West Bengal",
+    "Geographical area": "88,752",
+    "Very dense forest": "3,019",
+    "Mod. dense forest": "4,160",
+    "Open forest": "9,723",
+    "Total forest": "16,902",
+    "Percentage of geographical area": "19.04",
+    "Scrub": "146"
+  },
+  {
+    "State/UTs": "A & N Islands",
+    "Geographical area": "8,249",
+    "Very dense forest": "5,678",
+    "Mod. dense forest": "684",
+    "Open forest": "381",
+    "Total forest": "6,743",
+    "Percentage of geographical area": "81.74",
+    "Scrub": "1"
+  },
+  {
+    "State/UTs": "Chandigarh",
+    "Geographical area": "114",
+    "Very dense forest": "1.36",
+    "Mod. dense forest": "14.24",
+    "Open forest": "6.43",
+    "Total forest": "22.03",
+    "Percentage of geographical area": "19.32",
+    "Scrub": "0.10"
+  },
+  {
+    "State/UTs": "Dadra & Nagar Haveli",
+    "Geographical area": "491",
+    "Very dense forest": "0",
+    "Mod. dense forest": "80",
+    "Open forest": "127",
+    "Total forest": "207",
+    "Percentage of geographical area": "42.16",
+    "Scrub": "5"
+  },
+  {
+    "State/UTs": "Daman & Diu",
+    "Geographical area": "111",
+    "Very dense forest": "1.40",
+    "Mod. dense forest": "5.69",
+    "Open forest": "13.40",
+    "Total forest": "20.49",
+    "Percentage of geographical area": "18.46",
+    "Scrub": "0.19"
+  },
+  {
+    "State/UTs": "Lakshadweep",
+    "Geographical area": "30",
+    "Very dense forest": "0",
+    "Mod. dense forest": "16.09",
+    "Open forest": "11.01",
+    "Total forest": "27.10",
+    "Percentage of geographical area": "90.33",
+    "Scrub": "0.00"
+  },
+  {
+    "State/UTs": "Puducherry",
+    "Geographical area": "490",
+    "Very dense forest": "0",
+    "Mod. dense forest": "17.66",
+    "Open forest": "34.75",
+    "Total forest": "52.41",
+    "Percentage of geographical area": "10.70",
+    "Scrub": "0.00"
+  },
+  {
+    "State/UTs": "Grand Total",
+    "Geographical area": "32,87,469",
+    "Very dense forest": "99,278",
+    "Mod. dense forest": "3,08,472",
+    "Open forest": "3,04,499",
+    "Total forest": "7,12,249",
+    "Percentage of geographical area": "21.67",
+    "Scrub": "46,297"
+  }
+]
